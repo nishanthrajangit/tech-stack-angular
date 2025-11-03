@@ -4,15 +4,11 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "serve": "node app/server",
-    "server": "json-server --watch app/db.json"
+    "serve": "node app/server"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "express": "^4.16.2"
-  },
-  "devDependencies": {
-    "json-server": "^0.12.1"
   }
 }
